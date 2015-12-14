@@ -1,7 +1,7 @@
 ## Contents
-1. [Installing Famework](#installing-famework)
+1. [Hello World Setup](#hello-world-setup)
 
-## Installing Famework
+## Hello World Setup
 In order to make Famework ready to use, you have to do the following easy steps:
 
 1. Download the latest version of Famework from https://github.com/LaCodon/Famework (choose the latest tag version) and unzip the folder in any folder on your webserver.
