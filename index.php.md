@@ -1,4 +1,4 @@
-This file is very important for a Famework project. It's called on any request and responsible for general bootstrapping as well as running the actual Controller, Action and View.  
+This file is very important for a Famework project. It's called on any request and responsible for basic bootstrapping as well as running the actual Controller, Action and View.  
 Template:
 
 ```php
