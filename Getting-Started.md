@@ -33,6 +33,8 @@ In order to make Famework ready to use, you have to do the following easy steps:
     </IfModule>
     ```
 
+   See [Nginx docu](Nginx) for Nginx setup
+
 4. Paste the following in your /index.php and replace data with yours
 
     ```php
@@ -87,6 +89,8 @@ In order to make Famework ready to use, you have to do the following easy steps:
     ;db_pass = userPassword
     ```
 
+    See [config.ini section](config.ini) for more information.
+
 6. Paste the following in your /config/routes.ini file
 
     ```ini
@@ -97,6 +101,8 @@ In order to make Famework ready to use, you have to do the following easy steps:
     famework_controller = :controller
     famework_action = :action
     ```
+
+    See [routes.ini section](routes.ini) for more information.
 
 7. Paste the following in /controller/IndexController.php
 
@@ -121,3 +127,5 @@ In order to make Famework ready to use, you have to do the following easy steps:
         
     }
     ```
+
+    See [Controller](Controller), [Action](Action) and [View](View) sections for more information.
