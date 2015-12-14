@@ -3,6 +3,9 @@
 * Server Setup
  * [Nginx](Nginx)
  * [Apache](Apache)
+* [Configuration Files](Configuration-Files)
+ * [config.ini](config.ini)
+ * [routes.ini](routes.ini)
 * [Application Structure](Application-Structure)
  * [Controller](Controller)
  * [Action](Action)
