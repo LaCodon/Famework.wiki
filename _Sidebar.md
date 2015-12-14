@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Getting Started](Getting-Started)
+ * [index.php](index.php)
 * Server Setup
  * [Nginx](Nginx)
  * [Apache](Apache)
