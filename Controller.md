@@ -49,7 +49,7 @@ class IndexController extends Famework_Controller {
 
 ```
 
-See [the View page](View#turnLayoutOff) for more information about ```turnLayoutOff()```.
+See [Famework_View](Famework_View#turnLayoutOff) for more information about ```turnLayoutOff()```.
 
 ## Famework_Controller class
 
