@@ -2,6 +2,16 @@
 
 The config.ini file is the main config file of any Famework project. It's possible to freely choose a save path for this file but keep in mind, to also adapt the path in the line where it says ```$famework = new Famework(new Famework_Config('config.ini'), new Famework_Config('routes.ini'));``` (in /index.php).
 
+## Contents
+* [Famework Section](#famework-section)
+ * [public_root](#fameworkpublic_root)
+ * [view_path](#fameworkview_path)
+ * [use_session](#fameworkuse_session)
+* [Database Section](#database-section)
+ * [db_dsn](#databasedb_dsn)
+ * [db_user](#databasedb_user)
+ * [db_pass](#databasedb_pass)
+
 ***
 Default config.ini content:
 ```ini
