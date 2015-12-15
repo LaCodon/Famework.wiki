@@ -26,7 +26,7 @@ This sets the HTTP_ROOT path. Normaly you can leave this as it is. Just make sur
 
 ### famework.view_path
 *required*  
-Sets the folder path of your view folder. Again, make sure this is named equals to your PHP constant if you use one. Famework just needs the config param, **not** the constant.
+Sets the folder path of your view folder. Again, make sure this is named equally to your PHP constant if you use one. Famework just needs the config param, **not** the constant.
 
 ### famework.use_session 
 Set this to true if you always want ```Famework_Session::start();``` to get called on a request. This is **not** necessary in order to work with sessions. It's also possible to call ```Famework_Session::start();``` manuallay in a [Controller](Controller).
