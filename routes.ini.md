@@ -2,8 +2,11 @@
 This config file is required in order to route every request to a certain Controller, Action and View. It's possible to freely choose a save path for this file but keep in mind, to also adapt the path in the line where it says ```$famework = new Famework(new Famework_Config('config.ini'), new Famework_Config('routes.ini'));``` (in /index.php).
 
 ## Contents
-1. [Default section](#default-section)
-2. [General stuff](#general-stuff)
+* [Default section](#default-section)
+ * [famework_route](#defaultfamework_route)
+ * [famework_controller](#defaultfamework_controller)
+ * [famework_action](#defaultfamework_action)
+* [General stuff](#general-stuff)
  * [{root}](#root)
  * [Params in URL](#params-in-url)
 
