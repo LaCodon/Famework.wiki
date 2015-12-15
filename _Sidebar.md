@@ -12,4 +12,5 @@
  * [Action](Action)
  * [View](View)
 * Classes
+ * [Famework_Controller](Famework_Controller)
  * [Famework_View](Famework_View)
