@@ -1,5 +1,5 @@
 ## Contents
-1. [Hello World Setup](#hello-world-setup)
+* [Hello World Setup](#hello-world-setup)
 
 ## Hello World Setup
 In order to make Famework ready to use, you have to do the following easy steps:
