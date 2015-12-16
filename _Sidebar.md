@@ -14,4 +14,5 @@
 * Classes
  * [Famework_Controller](Famework_Controller)
  * [Famework_View](Famework_View)
+ * [Famework_Config](Famework_Config)
  * [Famework_Handler](Famework_Handler)
