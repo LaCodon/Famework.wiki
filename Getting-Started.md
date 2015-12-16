@@ -57,7 +57,7 @@ In order to make Famework ready to use, you have to do the following easy steps:
     // you can replace this with your own handlers
     // DEACTIVATE error_reporing on production
     error_reporting(E_ALL | E_STRICT);
-    Famework::registerDeafaultHandler();
+    Famework::registerDefaultHandler();
     // Famework::ENV_PROD for producation
     // this is just a nice constant
     Famework_Registry::setEnv(Famework::ENV_DEV);
