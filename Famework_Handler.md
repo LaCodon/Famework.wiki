@@ -5,7 +5,7 @@ This class offers the possibility to register a default error and exception hand
 ### registerDefaultHandler
 
 Register the two default handlers, one for errors and one for exceptions.  
-Call this in yout [/index.php](index.php).
+Call this in your [/index.php](index.php).
 
 ```php
 public static void registerDefaultHandler()
