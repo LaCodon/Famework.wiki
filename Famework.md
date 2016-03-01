@@ -16,7 +16,8 @@ This class represents the Famework Framework.
 
 ### registerDefaultHandler
 
-Registers the default error- and exceptionhandler for developers.
+Registers the default error- and exceptionhandler for developers.  
+Alias for [Famework_Handler::registerDefaultHandler()](Famework_Handler#registerdefaulthandler)
 
 ```php
 static void registerDefaultHandler()
