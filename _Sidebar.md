@@ -20,3 +20,4 @@
  * [Famework_Database](Famework_Database)
  * [Famework_Registry](Famework_Registry)
  * [Famework_Session](Famework_Session)
+ * [Famework_Request](Famework_Request)
