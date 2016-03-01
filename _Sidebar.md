@@ -18,3 +18,4 @@
  * [Famework_Config](Famework_Config)
  * [Famework_Handler](Famework_Handler)
  * [Famework_Database](Famework_Database)
+ * [Famework_Registry](Famework_Registry)
