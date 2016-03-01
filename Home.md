@@ -1,5 +1,3 @@
-This wiki is still under construction!
-
 This Wiki will provide all necessary information for developers to work efficiently with Famework. If you find a wrong information or miss any available function, feel free to write an issue!
 
 1. [What is Famework?](#what-is-famework)
