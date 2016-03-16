@@ -5,6 +5,7 @@
 * [addCSS()](#addcss)
 * [addJS()](#addjs)
 * [addMeta()](#addmeta)
+* [setLang()](#setlang)
 * [turnLayoutOff()](#turnlayoutoff)
 * [title()](#title)
 * [description()](#description)
@@ -48,6 +49,17 @@ void addMeta(string $name, string $content)
 | --------- | ------------------------------------------- |
 | **name**   | Value of the name attribute       |
 |**content**  | Value of the content attribute |
+
+### setLang
+Sets the html lang attribute.
+
+```php
+void setLang(string $lang)
+```
+
+| Parameter | Purpose                                     |
+| --------- | ------------------------------------------- |
+| **lang**   |The lang attribute|
 
 ### turnLayoutOff
 Turn the HTML frame completely off.  
