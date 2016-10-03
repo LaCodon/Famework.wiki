@@ -51,7 +51,7 @@ void handleRequest([string $path = NULL])
 
 ### truncateRequest
 
-Call this after [handleRequest()](#handlerequest) to reset controller and action. This results in a HTTP 404 error
+Call this after [handleRequest()](#handlerequest) to reset controller and action. This results in an HTTP 404 error
 
 ```php
 void truncateRequest()
