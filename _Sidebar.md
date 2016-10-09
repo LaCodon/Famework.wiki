@@ -15,6 +15,7 @@
  * [Famework](Famework)
  * [Famework_Controller](Famework_Controller)
  * [Famework_View](Famework_View)
+ * [Famework_View_Frame_Controller](Famework_View_Frame_Controller)
  * [Famework_Config](Famework_Config)
  * [Famework_Handler](Famework_Handler)
  * [Famework_Database](Famework_Database)
