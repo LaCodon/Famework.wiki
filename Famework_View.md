@@ -7,6 +7,7 @@
 * [addMeta()](#addmeta)
 * [setLang()](#setlang)
 * [turnLayoutOff()](#turnlayoutoff)
+* [ignoreView()](#ignoreview)
 * [title()](#title)
 * [description()](#description)
 * [setFrameController()](#setframecontroller)
@@ -67,6 +68,14 @@ Call this in the Action.
 
 ```php
 void turnLayoutOff()
+```
+
+### ignoreView
+Don't call/execute the view.php script.
+Call this in the Action.
+
+```php
+void ignoreView()
 ```
 
 ### title
