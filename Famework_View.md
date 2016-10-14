@@ -5,6 +5,7 @@
 * [addCSS()](#addcss)
 * [addJS()](#addjs)
 * [addMeta()](#addmeta)
+* [addHeadElement()](#addheadelement)
 * [setLang()](#setlang)
 * [turnLayoutOff()](#turnlayoutoff)
 * [ignoreView()](#ignoreview)
@@ -50,6 +51,18 @@ void addMeta(string $name, string $content)
 | --------- | ------------------------------------------- |
 | **name**   | Value of the name attribute       |
 |**content**  | Value of the content attribute |
+
+### addHeadElement
+Add html tag to the output HTML (inside the ```<head>``` tag).  
+Call this in the Action.
+
+```php
+void addHeadElement(string $elementHtml)
+```
+
+| Parameter | Purpose                                     |
+| --------- | ------------------------------------------- |
+| **elementHtml**   | The html code like ```<link href="[...]">```       |
 
 ### setLang
 Sets the html lang attribute.
