@@ -42,12 +42,13 @@ Call this to handle a request.
 Then call [Famework::loadController()](#loadcontroller).
 
 ```php
-void handleRequest([string $path = NULL])
+void handleRequest([string $path = NULL [, bool $allowSlashInParam = FALSE]])
 ```
 
 |Parameter|Purpose|
 |---|---|
 |**path**|The called path, if _NULL_, ```filter_input(INPUT_SERVER, 'REQUEST_URI', FILTER_SANITIZE_URL)``` will be used|
+|**allowSlashInParam**|Allow parameter to contain forward slashes. Only activate if really required!|
 
 ### truncateRequest
 
